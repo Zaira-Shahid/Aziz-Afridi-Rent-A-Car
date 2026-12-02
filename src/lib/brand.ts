@@ -5,7 +5,7 @@ export const brand = {
   // Real client details. Used for tel: links, wa.me links and shown through formatPhoneDisplay().
   phone: "+923001582404",
   whatsapp: "923001582404",
-  easypaisa: "0348 9899030",
+  easypaisa: "0300 1582404",
   // Email not provided by the client yet (placeholder, see the client checklist in CLAUDE.md).
   email: "info@example.com",
   currency: "PKR",
