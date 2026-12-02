@@ -3,8 +3,8 @@ export const brand = {
   shortName: "Aziz Afridi",
   tagline: "Premium car rental across Pakistan",
   // Real client details. Used for tel: links, wa.me links and shown through formatPhoneDisplay().
-  phone: "+923489899030",
-  whatsapp: "923489899030",
+  phone: "+923001582404",
+  whatsapp: "923001582404",
   easypaisa: "0348 9899030",
   // Email not provided by the client yet (placeholder, see the client checklist in CLAUDE.md).
   email: "info@example.com",

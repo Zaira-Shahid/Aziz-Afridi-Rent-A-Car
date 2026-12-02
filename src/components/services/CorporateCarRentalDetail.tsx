@@ -27,7 +27,7 @@ const bookingFields: BookingField[] = [
   { key: "company", label: "Company Name", placeholder: "Your company" },
   { key: "name", label: "Contact Person", placeholder: "Full name" },
   { key: "email", label: "Business Email", type: "email", placeholder: "name@company.com" },
-  { key: "phone", label: "Phone Number", type: "tel", placeholder: "0348 9899030" },
+  { key: "phone", label: "Phone Number", type: "tel", placeholder: "0300 1582404" },
   {
     key: "requirement",
     label: "Vehicle Requirement",
